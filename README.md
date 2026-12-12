@@ -8,8 +8,6 @@ They are not official Dokka releases.
 | Version | Built From |
 |---|---|
 | `2.3.1-transitive-aggregation.2` | [`transitive-dokka-aggregation`](https://github.com/ianbrandt/dokka/tree/transitive-dokka-aggregation) at `407e7b377` |
-| `2.3.1-transitive-aggregation.1` | [`transitive-dokka-aggregation`](https://github.com/ianbrandt/dokka/tree/transitive-dokka-aggregation) at `8b823004d` |
-
 ## Use a Build in a Gradle Project
 
 `<version>` is a version from the table above.
