@@ -1,0 +1,151 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.jetbrains.dokka",
+    "module": "dokka-maven-plugin",
+    "version": "2.3.1-transitive-aggregation.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "dokka-maven-plugin-2.3.1-transitive-aggregation.1.jar",
+          "url": "dokka-maven-plugin-2.3.1-transitive-aggregation.1.jar",
+          "size": 36880,
+          "sha512": "572f0de008e1673c538fd5c215b53caefd2b204871c112c6694f44946f74dcc00d5d8651ee09d97743e67c4adc0a71628282330e100025b9b5bbe243e58ed0ad",
+          "sha256": "cb99e3e4a6a6bfd4b6ba2cd83a0fecfa5feea3051a2064ba38b6e02df6784b0f",
+          "sha1": "2b9cd348f07610cfe2ff02b30a4978c09626112d",
+          "md5": "e0a9e86c2e862837017c53475c343f22"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.dokka",
+          "module": "analysis-kotlin-symbols",
+          "version": {
+            "requires": "2.3.1-transitive-aggregation.1"
+          },
+          "attributes": {
+            "org.gradle.dependency.bundling": "shadowed"
+          }
+        },
+        {
+          "group": "org.jetbrains.dokka",
+          "module": "dokka-core",
+          "version": {
+            "requires": "2.3.1-transitive-aggregation.1"
+          }
+        },
+        {
+          "group": "org.apache.maven",
+          "module": "maven-core",
+          "version": {
+            "requires": "3.5.0"
+          }
+        },
+        {
+          "group": "org.apache.maven",
+          "module": "maven-plugin-api",
+          "version": {
+            "requires": "3.5.0"
+          }
+        },
+        {
+          "group": "org.apache.maven.plugin-tools",
+          "module": "maven-plugin-annotations",
+          "version": {
+            "requires": "3.5.2"
+          }
+        },
+        {
+          "group": "org.apache.maven",
+          "module": "maven-archiver",
+          "version": {
+            "requires": "2.5"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dokka-maven-plugin-2.3.1-transitive-aggregation.1.jar",
+          "url": "dokka-maven-plugin-2.3.1-transitive-aggregation.1.jar",
+          "size": 36880,
+          "sha512": "572f0de008e1673c538fd5c215b53caefd2b204871c112c6694f44946f74dcc00d5d8651ee09d97743e67c4adc0a71628282330e100025b9b5bbe243e58ed0ad",
+          "sha256": "cb99e3e4a6a6bfd4b6ba2cd83a0fecfa5feea3051a2064ba38b6e02df6784b0f",
+          "sha1": "2b9cd348f07610cfe2ff02b30a4978c09626112d",
+          "md5": "e0a9e86c2e862837017c53475c343f22"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "dokka-maven-plugin-2.3.1-transitive-aggregation.1-sources.jar",
+          "url": "dokka-maven-plugin-2.3.1-transitive-aggregation.1-sources.jar",
+          "size": 15441,
+          "sha512": "a6106007f0717d1727b3a1151b613457ba5405400de47c29f488d7cd7e68a1f3f2a4e981c0a02e560b72cb1345ad9f2bcca7f63aede08e9f593b2c61aabd1734",
+          "sha256": "711012df41a1c4774f0a388a911986676b8a6cfa56e4ec9ece2a1199d255c44a",
+          "sha1": "879251c9f9e6db25bda44217a1c6920a3ba8fa24",
+          "md5": "b162e8477ad3725c2f4e1441c3fa96e6"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "dokka-maven-plugin-2.3.1-transitive-aggregation.1-javadoc.jar",
+          "url": "dokka-maven-plugin-2.3.1-transitive-aggregation.1-javadoc.jar",
+          "size": 19367,
+          "sha512": "e1be0958521a35359a7912b409df534e9d39ba7392de86ed4f4c0e21381124c71bf72455d0e2c07026bda715bd5b99b472bada02ebe1710a0544fddfa201f334",
+          "sha256": "e130c88b4a37782faf61202056c04f7760779f66fcc4d413a9c59a6c53fd698a",
+          "sha1": "ec0d482d658994a48632ec9cd076795ba8a4c2e3",
+          "md5": "761b6935c966093a3eda7cb9d7a2b23f"
+        }
+      ]
+    }
+  ]
+}

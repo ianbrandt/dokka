@@ -1,0 +1,157 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.jetbrains.dokka",
+    "module": "gfm-plugin",
+    "version": "2.3.1-transitive-aggregation.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "gfm-plugin-2.3.1-transitive-aggregation.1.jar",
+          "url": "gfm-plugin-2.3.1-transitive-aggregation.1.jar",
+          "size": 58680,
+          "sha512": "ade5a6ebbee3772a1e1f9fdf3a473eb0496a3d7bf361805c3b8555741eb3202a44b380adcf36c2a90dab16a37c20dc60ad7ea0a7eeb46ff220d5038306fdf037",
+          "sha256": "767283196696814447dcfeddde86a333e15dcfbb46ec27258d95df617cfa4b8e",
+          "sha1": "e07db91bbb6c43482d80c859fe46a5b188e65c00",
+          "md5": "9b2bfc9ec143d1755fa348e9d1436d44"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.dokka",
+          "module": "dokka-base",
+          "version": {
+            "requires": "2.3.1-transitive-aggregation.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect"
+        },
+        {
+          "group": "com.fasterxml.jackson.module",
+          "module": "jackson-module-kotlin",
+          "version": {
+            "requires": "2.22.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.22.4"
+          },
+          "reason": "CVE-2022-42003"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "gfm-plugin-2.3.1-transitive-aggregation.1.jar",
+          "url": "gfm-plugin-2.3.1-transitive-aggregation.1.jar",
+          "size": 58680,
+          "sha512": "ade5a6ebbee3772a1e1f9fdf3a473eb0496a3d7bf361805c3b8555741eb3202a44b380adcf36c2a90dab16a37c20dc60ad7ea0a7eeb46ff220d5038306fdf037",
+          "sha256": "767283196696814447dcfeddde86a333e15dcfbb46ec27258d95df617cfa4b8e",
+          "sha1": "e07db91bbb6c43482d80c859fe46a5b188e65c00",
+          "md5": "9b2bfc9ec143d1755fa348e9d1436d44"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "gfm-plugin-2.3.1-transitive-aggregation.1-sources.jar",
+          "url": "gfm-plugin-2.3.1-transitive-aggregation.1-sources.jar",
+          "size": 7886,
+          "sha512": "2c8ccbab263ff59296e9ebf4c5c48c7f8555ca9b6ad00233edda72eb7268f6fb1235f48ac75a6e66878d3ebc120f48eaf294317067da649ea7a2bd93b0a4f171",
+          "sha256": "fda0fa45102046031b06f38e8743627bf3d2ccd7bf5c6413469de71a59d54461",
+          "sha1": "a2b286243875c4f4758c84fbffb173cb9a40a6b4",
+          "md5": "93b703cfe105576c12551cfa6fbe2bec"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "gfm-plugin-2.3.1-transitive-aggregation.1-javadoc.jar",
+          "url": "gfm-plugin-2.3.1-transitive-aggregation.1-javadoc.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}
