@@ -1,0 +1,129 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.jetbrains.dokka",
+    "module": "kotlin-playground-samples-plugin",
+    "version": "2.3.1-transitive-aggregation.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotlin-playground-samples-plugin-2.3.1-transitive-aggregation.2.jar",
+          "url": "kotlin-playground-samples-plugin-2.3.1-transitive-aggregation.2.jar",
+          "size": 48014,
+          "sha512": "4136b39eeffc2c4ee381d997a1e56c22ddc16707a77312befffd56f1364eb61f267a83cc1171fe5fee838887f3a0d8370bc01fef2e77cdf72a6222313f078576",
+          "sha256": "35cc7303136006fb4b3c77f6dab4038b4551033f85a01978faea5e04350f14d3",
+          "sha1": "9b0f12ed0ccecdca4f7b9e7eac467285a87db464",
+          "md5": "f8770c3f352a2f83891b10ada9492fde"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.dokka",
+          "module": "dokka-base",
+          "version": {
+            "requires": "2.3.1-transitive-aggregation.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotlin-playground-samples-plugin-2.3.1-transitive-aggregation.2.jar",
+          "url": "kotlin-playground-samples-plugin-2.3.1-transitive-aggregation.2.jar",
+          "size": 48014,
+          "sha512": "4136b39eeffc2c4ee381d997a1e56c22ddc16707a77312befffd56f1364eb61f267a83cc1171fe5fee838887f3a0d8370bc01fef2e77cdf72a6222313f078576",
+          "sha256": "35cc7303136006fb4b3c77f6dab4038b4551033f85a01978faea5e04350f14d3",
+          "sha1": "9b0f12ed0ccecdca4f7b9e7eac467285a87db464",
+          "md5": "f8770c3f352a2f83891b10ada9492fde"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "kotlin-playground-samples-plugin-2.3.1-transitive-aggregation.2-sources.jar",
+          "url": "kotlin-playground-samples-plugin-2.3.1-transitive-aggregation.2-sources.jar",
+          "size": 7461,
+          "sha512": "2215c015755daacef62d3130106c88ceccb02a794d56fb717536c6072a110f323b455f65875f1130e567d7a10a39b31f199691d1721b1eff3808b5a0b15710e8",
+          "sha256": "8b6a3b3155b21b7fd672373713495f85dfb46d9f40240c4717673ce057c97910",
+          "sha1": "7ddc06065d28b9b02bff461d850c0e7b074a9d31",
+          "md5": "2a58d72ac0006631f62b7d74d703d71e"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "kotlin-playground-samples-plugin-2.3.1-transitive-aggregation.2-javadoc.jar",
+          "url": "kotlin-playground-samples-plugin-2.3.1-transitive-aggregation.2-javadoc.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}

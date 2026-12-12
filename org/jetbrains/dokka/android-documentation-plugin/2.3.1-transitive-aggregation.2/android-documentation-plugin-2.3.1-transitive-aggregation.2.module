@@ -1,0 +1,142 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.jetbrains.dokka",
+    "module": "android-documentation-plugin",
+    "version": "2.3.1-transitive-aggregation.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "android-documentation-plugin-2.3.1-transitive-aggregation.2.jar",
+          "url": "android-documentation-plugin-2.3.1-transitive-aggregation.2.jar",
+          "size": 11519,
+          "sha512": "0ad4c7bcd20f53ac9d79d123562a3efa1e900115e60dde98ef07a979a0f7f11ae116faf43a05881046ce8dcbb5a88890c7ad4a4a7047b4955628843406739f83",
+          "sha256": "8403195bdeff031958f6d0edd74a891103363fac8cf4c7d457a3c82a3c454511",
+          "sha1": "0386174beb9b4153fdd25678626297b405746fd8",
+          "md5": "baae9d31c5a8cb398c8fd57e25f6bd9d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.dokka",
+          "module": "dokka-base",
+          "version": {
+            "requires": "2.3.1-transitive-aggregation.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "android-documentation-plugin-2.3.1-transitive-aggregation.2.jar",
+          "url": "android-documentation-plugin-2.3.1-transitive-aggregation.2.jar",
+          "size": 11519,
+          "sha512": "0ad4c7bcd20f53ac9d79d123562a3efa1e900115e60dde98ef07a979a0f7f11ae116faf43a05881046ce8dcbb5a88890c7ad4a4a7047b4955628843406739f83",
+          "sha256": "8403195bdeff031958f6d0edd74a891103363fac8cf4c7d457a3c82a3c454511",
+          "sha1": "0386174beb9b4153fdd25678626297b405746fd8",
+          "md5": "baae9d31c5a8cb398c8fd57e25f6bd9d"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "android-documentation-plugin-2.3.1-transitive-aggregation.2-sources.jar",
+          "url": "android-documentation-plugin-2.3.1-transitive-aggregation.2-sources.jar",
+          "size": 2527,
+          "sha512": "ebbd64895adef4ff97c9f573314cf1278d6631a9857c1e0a3d4864597a88b2e6b8e40b350ff6ab2e48bb505de14edd170a1eaa63ba42536739787badf0b88a19",
+          "sha256": "344d661991f21c349f16960152ed80e6cd4d9413d93fd837c61cf1f9148e225d",
+          "sha1": "49ebc828b66415eba78230b4bc0deb324126432a",
+          "md5": "84ebb990c450e0e71727c2ffa1594bc2"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "android-documentation-plugin-2.3.1-transitive-aggregation.2-javadoc.jar",
+          "url": "android-documentation-plugin-2.3.1-transitive-aggregation.2-javadoc.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}
