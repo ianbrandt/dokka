@@ -7,7 +7,7 @@ They are not official Dokka releases.
 
 | Version | Built From |
 |---|---|
-| `2.3.1-transitive-aggregation.2` | [`transitive-dokka-aggregation`](https://github.com/ianbrandt/dokka/tree/transitive-dokka-aggregation) at `407e7b377` |
+| `2.3.1-transitive-aggregation.3` | [`transitive-dokka-aggregation`](https://github.com/ianbrandt/dokka/tree/transitive-dokka-aggregation) at `0654c3d2c` |
 
 ## Use a Build in a Gradle Project
 
@@ -47,3 +47,14 @@ They are not official Dokka releases.
    ```
 
    - If the plugin is a dependency of `buildSrc` or of an included build with build logic, set the version of `org.jetbrains.dokka:dokka-gradle-plugin` there.
+
+## Enable Transitive Aggregation
+
+The project dependencies of an aggregated subproject are also aggregated if this property is in the `gradle.properties` file of the root project:
+
+```properties
+org.jetbrains.dokka.gradle.enableTransitiveAggregation=true
+```
+
+It is disabled by default since `2.3.1-transitive-aggregation.3`. It was always enabled in earlier test builds.
+The limits are listed in the [documentation on the branch](https://github.com/ianbrandt/dokka/blob/transitive-dokka-aggregation/docs/topics/runners/dokka-gradle.md#aggregate-project-dependencies).
