@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.jetbrains.dokka-javadoc</groupId>
+  <artifactId>org.jetbrains.dokka-javadoc.gradle.plugin</artifactId>
+  <version>2.3.1-transitive-aggregation.3</version>
+  <packaging>pom</packaging>
+  <name>Dokka Gradle Plugin Javadoc</name>
+  <description>Dokka is the API documentation engine for Kotlin.
+
+This plugin generates output that looks like Javadoc websites.
+See https://kotlinlang.org/docs/dokka-javadoc.html for more information.
+
+The Javadoc output format is still in Alpha, so you may find bugs and experience migration issues when using it.
+Successful integration with tools that accept Java's Javadoc HTML as input is not guaranteed.
+You use it at your own risk.</description>
+  <url>https://github.com/Kotlin/dokka</url>
+  <licenses>
+    <license>
+      <name>The Apache Software License, Version 2.0</name>
+      <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <id>JetBrains</id>
+      <name>JetBrains Team</name>
+      <organization>JetBrains</organization>
+      <organizationUrl>https://www.jetbrains.com</organizationUrl>
+    </developer>
+  </developers>
+  <scm>
+    <connection>scm:git:git://github.com/Kotlin/dokka.git</connection>
+    <url>https://github.com/Kotlin/dokka</url>
+  </scm>
+  <dependencies>
+    <dependency>
+      <groupId>org.jetbrains.dokka</groupId>
+      <artifactId>dokka-gradle-plugin</artifactId>
+      <version>2.3.1-transitive-aggregation.3</version>
+    </dependency>
+  </dependencies>
+</project>

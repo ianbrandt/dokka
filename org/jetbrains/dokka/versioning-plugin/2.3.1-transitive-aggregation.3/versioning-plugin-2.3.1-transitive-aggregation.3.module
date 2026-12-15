@@ -1,0 +1,185 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.jetbrains.dokka",
+    "module": "versioning-plugin",
+    "version": "2.3.1-transitive-aggregation.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "versioning-plugin-2.3.1-transitive-aggregation.3.jar",
+          "url": "versioning-plugin-2.3.1-transitive-aggregation.3.jar",
+          "size": 130148,
+          "sha512": "bb74a49afa3ac66eaf39dcfe712f7e7716b13ae9c39bbf1541648dd563e65d53d79d891869a0a1644aebeb633c571ef64b2b0120b86db1abbedd49634048f0b3",
+          "sha256": "7b111b5ca048439e79a00dc9066df445d794b228901cd5a5f1a7c8edae0d8a8b",
+          "sha1": "81ce70ed719600d5a929acd5a7b52f26d39a8d95",
+          "md5": "0258d4de8d800f41e342ce891c422d20"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.dokka",
+          "module": "dokka-base",
+          "version": {
+            "requires": "2.3.1-transitive-aggregation.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.dokka",
+          "module": "templating-plugin",
+          "version": {
+            "requires": "2.3.1-transitive-aggregation.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect"
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-html-jvm",
+          "version": {
+            "requires": "0.9.1"
+          }
+        },
+        {
+          "group": "org.apache.maven",
+          "module": "maven-artifact",
+          "version": {
+            "requires": "3.8.5"
+          }
+        },
+        {
+          "group": "com.fasterxml.jackson.module",
+          "module": "jackson-module-kotlin",
+          "version": {
+            "requires": "2.22.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "com.fasterxml.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "2.22.4"
+          },
+          "reason": "CVE-2022-42003"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "versioning-plugin-2.3.1-transitive-aggregation.3.jar",
+          "url": "versioning-plugin-2.3.1-transitive-aggregation.3.jar",
+          "size": 130148,
+          "sha512": "bb74a49afa3ac66eaf39dcfe712f7e7716b13ae9c39bbf1541648dd563e65d53d79d891869a0a1644aebeb633c571ef64b2b0120b86db1abbedd49634048f0b3",
+          "sha256": "7b111b5ca048439e79a00dc9066df445d794b228901cd5a5f1a7c8edae0d8a8b",
+          "sha1": "81ce70ed719600d5a929acd5a7b52f26d39a8d95",
+          "md5": "0258d4de8d800f41e342ce891c422d20"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "versioning-plugin-2.3.1-transitive-aggregation.3-sources.jar",
+          "url": "versioning-plugin-2.3.1-transitive-aggregation.3-sources.jar",
+          "size": 13358,
+          "sha512": "aaedbc55db41a349f7c4ab3d2afddd49e16f1540e96cf8934e2903a4cff7080252972ec915c4389c52ef4f279aecaad16ff784393f76d0ee3a239ec2f810a2f3",
+          "sha256": "486ea735457619966fa579187567de060af1fb810c9064c327627d8be3e608d1",
+          "sha1": "bd92f44a5cea58fce8dd5b520be53acebeba5e62",
+          "md5": "7f6bb11df17d99f50470658720496d5b"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "versioning-plugin-2.3.1-transitive-aggregation.3-javadoc.jar",
+          "url": "versioning-plugin-2.3.1-transitive-aggregation.3-javadoc.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}

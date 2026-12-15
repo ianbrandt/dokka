@@ -1,0 +1,122 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.jetbrains.dokka",
+    "module": "analysis-kotlin-api",
+    "version": "2.3.1-transitive-aggregation.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "analysis-kotlin-api-2.3.1-transitive-aggregation.3.jar",
+          "url": "analysis-kotlin-api-2.3.1-transitive-aggregation.3.jar",
+          "size": 23546,
+          "sha512": "6d9d1e8fbb63e5b1c451f313b8696de9ede6141082623b0d084374dc41829b0cb2a257861ffbc098971081e6491e7f23062016a5eb9ea67a7bd33d600acfe4ba",
+          "sha256": "0113df4eda0e37d78a40681d875c5d850a91851b6b18446cd6626abea68f0b40",
+          "sha1": "98d2b51f2219ae4af3c0831e632d184ab9500264",
+          "md5": "e48d547c6da3a84447077acb38ad1d77"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "analysis-kotlin-api-2.3.1-transitive-aggregation.3.jar",
+          "url": "analysis-kotlin-api-2.3.1-transitive-aggregation.3.jar",
+          "size": 23546,
+          "sha512": "6d9d1e8fbb63e5b1c451f313b8696de9ede6141082623b0d084374dc41829b0cb2a257861ffbc098971081e6491e7f23062016a5eb9ea67a7bd33d600acfe4ba",
+          "sha256": "0113df4eda0e37d78a40681d875c5d850a91851b6b18446cd6626abea68f0b40",
+          "sha1": "98d2b51f2219ae4af3c0831e632d184ab9500264",
+          "md5": "e48d547c6da3a84447077acb38ad1d77"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "analysis-kotlin-api-2.3.1-transitive-aggregation.3-sources.jar",
+          "url": "analysis-kotlin-api-2.3.1-transitive-aggregation.3-sources.jar",
+          "size": 15280,
+          "sha512": "91878f7577a4ab76a9904c588c653f048b9e1d5950a4197521c29c716dba9250c7bc51e667fafc462d22a84099e1dee47b311ee58c08d31e072dddcba56a35c5",
+          "sha256": "50f64a7a63683b223245ed82d3392a8686cdd752d19c636fa75c5971c537a469",
+          "sha1": "3f3585d6e0da559ff462a75ab00e5ee4e93704f4",
+          "md5": "07c58c87758a7dd849920e2c5eca1d34"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "analysis-kotlin-api-2.3.1-transitive-aggregation.3-javadoc.jar",
+          "url": "analysis-kotlin-api-2.3.1-transitive-aggregation.3-javadoc.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}

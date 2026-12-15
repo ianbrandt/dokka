@@ -1,0 +1,184 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.jetbrains.dokka",
+    "module": "jekyll-template-processing-plugin",
+    "version": "2.3.1-transitive-aggregation.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jekyll-template-processing-plugin-2.3.1-transitive-aggregation.3.jar",
+          "url": "jekyll-template-processing-plugin-2.3.1-transitive-aggregation.3.jar",
+          "size": 14945,
+          "sha512": "e580f8ef7b93cb28d18be28476d8c953d261def1b46530f8633ebf17943cf1286424acc70c66d4b17b1454dc5124f09cceb4f338793232105a39688776df9ef0",
+          "sha256": "f5f2955c978ff51f3a378b6559b092d83ad5e8c44640825b31295b46774e14a9",
+          "sha1": "aa3989c195db73fa3fd8a6351c00ad7adc2b68ee",
+          "md5": "2f1f088501a3c312fa176384c3bbe3d4"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.dokka",
+          "module": "dokka-base",
+          "version": {
+            "requires": "2.3.1-transitive-aggregation.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.dokka",
+          "module": "jekyll-plugin",
+          "version": {
+            "requires": "2.3.1-transitive-aggregation.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.dokka",
+          "module": "all-modules-page-plugin",
+          "version": {
+            "requires": "2.3.1-transitive-aggregation.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.dokka",
+          "module": "templating-plugin",
+          "version": {
+            "requires": "2.3.1-transitive-aggregation.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.dokka",
+          "module": "gfm-plugin",
+          "version": {
+            "requires": "2.3.1-transitive-aggregation.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.dokka",
+          "module": "gfm-template-processing-plugin",
+          "version": {
+            "requires": "2.3.1-transitive-aggregation.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect"
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jekyll-template-processing-plugin-2.3.1-transitive-aggregation.3.jar",
+          "url": "jekyll-template-processing-plugin-2.3.1-transitive-aggregation.3.jar",
+          "size": 14945,
+          "sha512": "e580f8ef7b93cb28d18be28476d8c953d261def1b46530f8633ebf17943cf1286424acc70c66d4b17b1454dc5124f09cceb4f338793232105a39688776df9ef0",
+          "sha256": "f5f2955c978ff51f3a378b6559b092d83ad5e8c44640825b31295b46774e14a9",
+          "sha1": "aa3989c195db73fa3fd8a6351c00ad7adc2b68ee",
+          "md5": "2f1f088501a3c312fa176384c3bbe3d4"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "jekyll-template-processing-plugin-2.3.1-transitive-aggregation.3-sources.jar",
+          "url": "jekyll-template-processing-plugin-2.3.1-transitive-aggregation.3-sources.jar",
+          "size": 2084,
+          "sha512": "c144d9237f0ac4cc7d0379d70aa3bcb737ce6474f387d56740cc07af88d1c319895a65e9bb8d23d3cc29573663c5e85b089cecde1773f05e4118850e55860e8f",
+          "sha256": "7d629c47d44ac278b280aae2bc8b0dd86946e8720504e13318d1951b19e28bbc",
+          "sha1": "03c05ad119e0641a8f8806a07ea1b25b41d0df22",
+          "md5": "e5d5405d515e8991ed70c6e281ada1e0"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "jekyll-template-processing-plugin-2.3.1-transitive-aggregation.3-javadoc.jar",
+          "url": "jekyll-template-processing-plugin-2.3.1-transitive-aggregation.3-javadoc.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}
