@@ -1,0 +1,149 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.jetbrains.dokka",
+    "module": "jekyll-plugin",
+    "version": "2.3.1-transitive-aggregation.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jekyll-plugin-2.3.1-transitive-aggregation.4.jar",
+          "url": "jekyll-plugin-2.3.1-transitive-aggregation.4.jar",
+          "size": 23509,
+          "sha512": "17c59816efc3a67c94cf8f567e9bbe8615b3acffb7cc6b3e48a9d7087b2fb78882c2d66bb28ed526fd6627ae9f8609535b4ace7f31b574a11bcdf84d07a39820",
+          "sha256": "9975f5dbfd57816590aae855e155dbec461f7c3c18ccc71925a5052b0c86dbf3",
+          "sha1": "408cddc34efdae15e3962f0be6a65f76af963320",
+          "md5": "738b2fa3b94a7ddb2860c0f27820f8cc"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.dokka",
+          "module": "dokka-base",
+          "version": {
+            "requires": "2.3.1-transitive-aggregation.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.dokka",
+          "module": "gfm-plugin",
+          "version": {
+            "requires": "2.3.1-transitive-aggregation.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "jekyll-plugin-2.3.1-transitive-aggregation.4.jar",
+          "url": "jekyll-plugin-2.3.1-transitive-aggregation.4.jar",
+          "size": 23509,
+          "sha512": "17c59816efc3a67c94cf8f567e9bbe8615b3acffb7cc6b3e48a9d7087b2fb78882c2d66bb28ed526fd6627ae9f8609535b4ace7f31b574a11bcdf84d07a39820",
+          "sha256": "9975f5dbfd57816590aae855e155dbec461f7c3c18ccc71925a5052b0c86dbf3",
+          "sha1": "408cddc34efdae15e3962f0be6a65f76af963320",
+          "md5": "738b2fa3b94a7ddb2860c0f27820f8cc"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "jekyll-plugin-2.3.1-transitive-aggregation.4-sources.jar",
+          "url": "jekyll-plugin-2.3.1-transitive-aggregation.4-sources.jar",
+          "size": 2311,
+          "sha512": "6a35cc26ca225b158a7c8059cceb45ecc8f0b3056551d2fd068a11db819bb0cfbd3f550b1004bc6dcac0c00c201cfb6f98fa73ae0b6c2fbdd3c68b1581404c67",
+          "sha256": "644feb77f3c7671410d3d3cca8a994c2ba5aee9c9318ea0a4f58d9b14fefac70",
+          "sha1": "796b4bf8d3137ff6617d2694458a899fb69404e5",
+          "md5": "52dc213eda57f6cfe3c59ea549f4e507"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "jekyll-plugin-2.3.1-transitive-aggregation.4-javadoc.jar",
+          "url": "jekyll-plugin-2.3.1-transitive-aggregation.4-javadoc.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}

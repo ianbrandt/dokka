@@ -1,0 +1,142 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.jetbrains.dokka",
+    "module": "kotlin-as-java-plugin",
+    "version": "2.3.1-transitive-aggregation.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotlin-as-java-plugin-2.3.1-transitive-aggregation.4.jar",
+          "url": "kotlin-as-java-plugin-2.3.1-transitive-aggregation.4.jar",
+          "size": 145670,
+          "sha512": "bd05fb1aa265b61935a036d94159070c40ab45178b2313519c3da4d77bd07e9d5162a8afa053ce1cf3d205ed7f687750b725cfe10add0357b82c8f2ac5e5a490",
+          "sha256": "9508690bb22e8162225c14ef91a82365f9a9257643d42ec0f33dbb47818d3fc8",
+          "sha1": "45336e86ad1ebc82c50c3e6bef8ef2842d62aa65",
+          "md5": "debade5bc44f847b3c263dbd3e5c929b"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.dokka",
+          "module": "dokka-base",
+          "version": {
+            "requires": "2.3.1-transitive-aggregation.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "kotlin-as-java-plugin-2.3.1-transitive-aggregation.4.jar",
+          "url": "kotlin-as-java-plugin-2.3.1-transitive-aggregation.4.jar",
+          "size": 145670,
+          "sha512": "bd05fb1aa265b61935a036d94159070c40ab45178b2313519c3da4d77bd07e9d5162a8afa053ce1cf3d205ed7f687750b725cfe10add0357b82c8f2ac5e5a490",
+          "sha256": "9508690bb22e8162225c14ef91a82365f9a9257643d42ec0f33dbb47818d3fc8",
+          "sha1": "45336e86ad1ebc82c50c3e6bef8ef2842d62aa65",
+          "md5": "debade5bc44f847b3c263dbd3e5c929b"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "kotlin-as-java-plugin-2.3.1-transitive-aggregation.4-sources.jar",
+          "url": "kotlin-as-java-plugin-2.3.1-transitive-aggregation.4-sources.jar",
+          "size": 20072,
+          "sha512": "7ce2c70485384e6bc599eb9faae720d5d5ba3ac9cd448e1a506cb40588ea2b244db115e505f27f6dccd7855d1b4f117b9dc2634d6013cf9d9760b10047482766",
+          "sha256": "ea20b8dadb509aec6416edb3b509439e00f81f3b0c364651dba2f5748af76350",
+          "sha1": "9399813b33adff1fcae00dc478177aa4972cd5e6",
+          "md5": "707d30fd537ce7c92c8c2064a9ffed00"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "kotlin-as-java-plugin-2.3.1-transitive-aggregation.4-javadoc.jar",
+          "url": "kotlin-as-java-plugin-2.3.1-transitive-aggregation.4-javadoc.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}

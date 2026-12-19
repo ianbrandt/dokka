@@ -1,0 +1,149 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.jetbrains.dokka",
+    "module": "dokka-test-api",
+    "version": "2.3.1-transitive-aggregation.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.dokka",
+          "module": "dokka-core",
+          "version": {
+            "requires": "2.3.1-transitive-aggregation.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dokka-test-api-2.3.1-transitive-aggregation.4.jar",
+          "url": "dokka-test-api-2.3.1-transitive-aggregation.4.jar",
+          "size": 61610,
+          "sha512": "77a5532223959650ca0a976394ee34b9508e1f0a558792756b09f8ef6cd6f2c666fec9a13a8402780b7dc11d8330be5a188d99842214c03681d247cec93f993e",
+          "sha256": "3498462f303e4501271d7dcd8b041365302a2ca9b82edd035338ab31bde2e2e7",
+          "sha1": "4682aaf3881cd7e700717da5728787e1e3afcd49",
+          "md5": "870bf1b5e649695eb8d802fd0cedb51a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect"
+        },
+        {
+          "group": "org.jetbrains.dokka",
+          "module": "dokka-core",
+          "version": {
+            "requires": "2.3.1-transitive-aggregation.4"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-reflect",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "dokka-test-api-2.3.1-transitive-aggregation.4.jar",
+          "url": "dokka-test-api-2.3.1-transitive-aggregation.4.jar",
+          "size": 61610,
+          "sha512": "77a5532223959650ca0a976394ee34b9508e1f0a558792756b09f8ef6cd6f2c666fec9a13a8402780b7dc11d8330be5a188d99842214c03681d247cec93f993e",
+          "sha256": "3498462f303e4501271d7dcd8b041365302a2ca9b82edd035338ab31bde2e2e7",
+          "sha1": "4682aaf3881cd7e700717da5728787e1e3afcd49",
+          "md5": "870bf1b5e649695eb8d802fd0cedb51a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "dokka-test-api-2.3.1-transitive-aggregation.4-sources.jar",
+          "url": "dokka-test-api-2.3.1-transitive-aggregation.4-sources.jar",
+          "size": 9411,
+          "sha512": "64a2543e1259cf68c1a148ec7f2a8d8ebfade2c2a4085f19f94ca038a588800b56d4063cf538cab214eae39487807e03a2e880c1bfbaec0913d27b870d82710d",
+          "sha256": "6be3561a9d201dc25b3d95dd90f6a92d994f348b4e983e973fd7d69655d858e9",
+          "sha1": "3356c5021bafc8d50eccd2aef33e1e58b3f794f2",
+          "md5": "5d8f80492f0e4626ebc40f5dba2f1dd6"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "dokka-test-api-2.3.1-transitive-aggregation.4-javadoc.jar",
+          "url": "dokka-test-api-2.3.1-transitive-aggregation.4-javadoc.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}
