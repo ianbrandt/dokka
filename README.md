@@ -7,7 +7,7 @@ They are not official Dokka releases.
 
 | Version | Built From |
 |---|---|
-| `2.3.1-transitive-aggregation.3` | [`transitive-dokka-aggregation`](https://github.com/ianbrandt/dokka/tree/transitive-dokka-aggregation) at `0654c3d2c` |
+| `2.3.1-transitive-aggregation.4` | [`transitive-dokka-aggregation`](https://github.com/ianbrandt/dokka/tree/transitive-dokka-aggregation) at `7a0796c07` |
 
 ## Use a Build in a Gradle Project
 
